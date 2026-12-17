@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "displayVersion": "Andromeda V1.0.1",
+  "version": "1.0.2",
+  "displayVersion": "Andromeda V1.0.2",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/dist/mh-auto-news-poster.zip",
-  "changelog": "Andromeda V1.0.1 — Hardened RSA-2048 Anti-Clone Firebase Attestation, Offline Fail-Closed Integrity, HMAC-Sealed License Cache, and Music Widget under System Menu."
+  "changelog": "Andromeda V1.0.2 — Added System Section Update Notification Badge, Check Update Notification button, and 1-Click Update & Activate directly from GitHub releases."
 }
