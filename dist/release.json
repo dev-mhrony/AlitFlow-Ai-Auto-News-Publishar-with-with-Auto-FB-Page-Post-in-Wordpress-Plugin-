@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
-  "displayVersion": "Andromeda V1.0.3",
+  "version": "1.0.4",
+  "displayVersion": "Andromeda V1.0.4",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/dist/mh-auto-news-poster.zip",
-  "changelog": "Andromeda V1.0.3 — Fixed Invalid URL error when activating curated Country News Feeds."
+  "changelog": "Andromeda V1.0.4 — Fixed false-positive Invalid URL errors on Country Feed activation/addition and safe_http_get while preserving full SSRF & RSA-2048 security."
 }
