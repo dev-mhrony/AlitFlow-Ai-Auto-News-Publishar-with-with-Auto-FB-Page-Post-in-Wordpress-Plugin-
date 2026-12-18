@@ -1,0 +1,8 @@
+{
+  "version": "1.0.6",
+  "displayVersion": "Andromeda V1.0.6",
+  "minRequiredVersion": "1.0.0",
+  "forceUpdate": false,
+  "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
+  "changelog": "Andromeda V1.0.6 — Added Category dropdown on Country Feed activation, fixed PDF Billing Voucher nonce verification, separated single-payment PDF Voucher vs full Billing Statement, and moved release package to AlitBD/AlitFlow.zip."
+}
