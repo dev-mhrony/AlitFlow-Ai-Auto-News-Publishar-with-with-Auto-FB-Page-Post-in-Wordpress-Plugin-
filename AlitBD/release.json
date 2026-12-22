@@ -1,8 +1,8 @@
 {
-  "version": "1.0.9",
-  "displayVersion": "Andromeda V1.0.9",
+  "version": "1.1.0",
+  "displayVersion": "Andromeda V1.1.0",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "changelog": "Andromeda V1.0.9 — Redesigned Executive Dashboard Command Center with News Quota, Social Media (FB & IG), Live Traffic & Bot Shield, AI/Automation Health, Quick Navigation Hub, and Recent Activity."
+  "changelog": "Andromeda V1.1.0 — Fixed AI Content Rewriter & SEO Optimizer connection/JSON parsing, added dynamic ChatGPT & Gemini model selector with Auto-Recommend Quota-Saver fallback, and automatic API key provider detection."
 }
