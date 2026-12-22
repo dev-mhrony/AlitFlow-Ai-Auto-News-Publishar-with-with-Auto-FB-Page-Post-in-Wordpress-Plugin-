@@ -1,8 +1,8 @@
 {
-  "version": "1.1.3",
-  "displayVersion": "Andromeda V1.1.3",
+  "version": "1.1.4",
+  "displayVersion": "Andromeda V1.1.4",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "changelog": "Andromeda V1.1.3 — Fixed masked API key fallback causing wrong-provider errors when switching keys, and enforced dual Email + License Key verification for multi-website activation."
+  "changelog": "Andromeda V1.1.4 — Restored original License Key & Email subscription activation behavior while keeping the AI API key fix."
 }
