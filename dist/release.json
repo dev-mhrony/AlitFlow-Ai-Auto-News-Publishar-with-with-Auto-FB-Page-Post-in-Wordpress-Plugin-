@@ -1,8 +1,8 @@
 {
-  "version": "1.0.8",
-  "displayVersion": "Andromeda V1.0.8",
+  "version": "1.0.9",
+  "displayVersion": "Andromeda V1.0.9",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "changelog": "Andromeda V1.0.8 — Added daily-reset Bot IP Shield with Yesterday/7d stats, Currently Viewing live pulse on World Map, Today default & All Time last in Country Analytics, removed Auto Imports card, and auto-activated Lifetime FB/IG tokens when App ID & Secret are set."
+  "changelog": "Andromeda V1.0.9 — Redesigned Executive Dashboard Command Center with News Quota, Social Media (FB & IG), Live Traffic & Bot Shield, AI/Automation Health, Quick Navigation Hub, and Recent Activity."
 }
