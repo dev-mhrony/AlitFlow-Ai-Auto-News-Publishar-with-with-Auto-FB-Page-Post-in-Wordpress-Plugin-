@@ -1,8 +1,8 @@
 {
-  "version": "1.1.6",
-  "displayVersion": "Andromeda V1.1.6",
+  "version": "1.2.0",
+  "displayVersion": "Andromeda V1.2.0",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "changelog": "Andromeda V1.1.6 — Fixed 1-Click AI Write & Post Network error timeout and added automatic AI + Rules category detection when publishing trending news."
+  "changelog": "Andromeda V1.2.0 — Added Global News (GDELT) under News Management above Country News, with flags, A-Z & search filtering, and category-wise auto-post feed boxes."
 }
