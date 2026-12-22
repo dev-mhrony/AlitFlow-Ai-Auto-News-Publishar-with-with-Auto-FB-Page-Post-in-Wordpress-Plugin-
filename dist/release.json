@@ -1,8 +1,8 @@
 {
-  "version": "1.1.4",
-  "displayVersion": "Andromeda V1.1.4",
+  "version": "1.1.5",
+  "displayVersion": "Andromeda V1.1.5",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "changelog": "Andromeda V1.1.4 — Restored original License Key & Email subscription activation behavior while keeping the AI API key fix."
+  "changelog": "Andromeda V1.1.5 — Added Primary-Site Approval flow for 2nd+ website email connections with pending request banner, Approve/Reject actions, and Disconnect support."
 }
