@@ -1,10 +1,10 @@
 {
-  "version": "1.2.4",
-  "displayVersion": "Andromeda V1.2.4",
+  "version": "1.2.5",
+  "displayVersion": "Andromeda V1.2.5",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "majorUpdate": false,
   "graceDays": 3,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "changelog": "Andromeda V1.2.4 — Fixed GDELT Global News upload with rate-limit retry + Google News RSS fallback, added A-Z City directory inside countries, and added No-App-Review Facebook Browser Token 1-Click Page dropdown."
+  "changelog": "Andromeda V1.2.5 — Facebook scheduled auto-post now checks only today's latest 3 posts (ID DESC) with Fallback Random Text fallback, drops previous-day pending posts, and displays a clean Connected summary card in Page settings."
 }
