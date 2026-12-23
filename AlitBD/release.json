@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
-  "displayVersion": "Andromeda V1.2.1",
-  "minRequiredVersion": "1.0.0",
-  "forceUpdate": false,
+  "version": "1.2.2",
+  "displayVersion": "Andromeda V1.2.2",
+  "minRequiredVersion": "1.2.2",
+  "forceUpdate": true,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "changelog": "Andromeda V1.2.1 — Fixed 1-click updater 'Filesystem credentials required' error on older plugin installs by forcing direct FS when writable and adding ZipArchive fallback."
+  "changelog": "Andromeda V1.2.2 — Fixed Trending 1-Click AI Write & Post featured image attachment, added 1-Click Facebook Page Browser OAuth connect alongside Manual connect, and enforced mandatory security update for older versions."
 }
