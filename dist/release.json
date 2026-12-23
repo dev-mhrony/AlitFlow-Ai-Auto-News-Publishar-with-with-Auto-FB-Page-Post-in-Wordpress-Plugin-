@@ -1,10 +1,10 @@
 {
-  "version": "1.2.3",
-  "displayVersion": "Andromeda V1.2.3",
+  "version": "1.2.4",
+  "displayVersion": "Andromeda V1.2.4",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "majorUpdate": false,
   "graceDays": 3,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "changelog": "Andromeda V1.2.3 — Zero-input 1-Click Facebook Page Connect with Page dropdown & permissions acceptance, plus 3-day update grace period and immediate Major Update lock."
+  "changelog": "Andromeda V1.2.4 — Fixed GDELT Global News upload with rate-limit retry + Google News RSS fallback, added A-Z City directory inside countries, and added No-App-Review Facebook Browser Token 1-Click Page dropdown."
 }
