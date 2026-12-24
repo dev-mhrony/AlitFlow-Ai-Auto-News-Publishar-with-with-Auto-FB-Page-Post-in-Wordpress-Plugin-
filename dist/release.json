@@ -1,10 +1,10 @@
 {
-  "version": "1.2.8",
-  "displayVersion": "Andromeda V1.2.8",
+  "version": "1.2.9",
+  "displayVersion": "Andromeda V1.2.9",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "majorUpdate": false,
   "graceDays": 3,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "changelog": "Andromeda V1.2.8 — Trending 1-Click AI Write & Post now persists published state and blocks duplicate re-posting across page refreshes; Facebook 1-Click Connect now defaults to the No-App-Review Token Helper popup + Page dropdown to avoid Meta 'Feature unavailable' errors."
+  "changelog": "Andromeda V1.2.9 — Enhanced Country Block with real proxy/CDN IP detection, HTTPS GeoIP fallback (ipwho.is + ip-api.com), and styled Bengali HTTP 403 block page with VPN notice while keeping wp-admin unblocked."
 }
