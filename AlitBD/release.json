@@ -1,10 +1,11 @@
 {
-  "version": "1.2.11",
-  "displayVersion": "Andromeda V1.2.11",
+  "version": "1.2.12",
+  "displayVersion": "Andromeda V1.2.12",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "majorUpdate": false,
   "graceDays": 3,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "changelog": "Andromeda V1.2.11 — Fixed 'Could not write temporary update ZIP file' error by trying multiple writable temp/staging directories (wp-content/upgrade, wp-content, plugins, plugin dir) during direct updates."
+  "packageSha256": "ed183fe2435b585114c766a1ce0180e3326c5df9d00107e333a4ed08bc709414",
+  "changelog": "Andromeda V1.2.12 — Fixed 'The link you followed has expired' (HTML-encoded nonce URL redirect) and 'Could not write temporary update ZIP file' (added wp-content/uploads/alitflow-tmp fallback & direct write), plus added strict official GitHub URL pinning, SHA-256 ZIP integrity verification, and Zip Slip traversal protection."
 }
