@@ -1,10 +1,10 @@
 {
-  "version": "1.2.9",
-  "displayVersion": "Andromeda V1.2.9",
+  "version": "1.2.10",
+  "displayVersion": "Andromeda V1.2.10",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "majorUpdate": false,
   "graceDays": 3,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "changelog": "Andromeda V1.2.9 — Strengthened Country Block with real visitor IP detection (Cloudflare/proxy headers + HTTPS GeoJS fallback), UK/GB normalization, styled Bengali VPN notice page, and guaranteed wp-admin/admin-user bypass."
+  "changelog": "Andromeda V1.2.10 — Wrapped early Bot Shield & Country Block hooks in Throwable guards to prevent frontend critical errors, added headers_sent() checks, added ipwho.is HTTPS fallback, and enforced strict country lookup for Country Block."
 }
