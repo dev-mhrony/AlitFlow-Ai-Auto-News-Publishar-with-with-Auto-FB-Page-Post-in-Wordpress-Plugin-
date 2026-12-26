@@ -1,11 +1,11 @@
 {
-  "version": "1.2.12",
-  "displayVersion": "Andromeda V1.2.12",
+  "version": "1.2.13",
+  "displayVersion": "Andromeda V1.2.13",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "majorUpdate": false,
   "graceDays": 3,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "packageSha256": "ed183fe2435b585114c766a1ce0180e3326c5df9d00107e333a4ed08bc709414",
-  "changelog": "Andromeda V1.2.12 — Fixed 'The link you followed has expired' (HTML-encoded nonce URL redirect) and 'Could not write temporary update ZIP file' (added wp-content/uploads/alitflow-tmp fallback & direct write), plus added strict official GitHub URL pinning, SHA-256 ZIP integrity verification, and Zip Slip traversal protection."
+  "packageSha256": "0f1bb677e0a63b09ba8231cfdbffbe72d368570a9dc23a36c1b35101fafbccfe",
+  "changelog": "Andromeda V1.2.13 — Added smart image compression (<=150 KB while preserving resolution), upgraded Country Block to a full custom Bengali HTML page with VPN guidance, and removed Facebook Extend Token option so manually entered Page tokens stay permanently connected for lifetime."
 }
