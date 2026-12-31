@@ -6,6 +6,6 @@
   "majorUpdate": false,
   "graceDays": 3,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "packageSha256": "177e88c971abfaa86bca949d71238517c5b9790510e602bb4e2f3b500c962e59",
-  "changelog": "Andromeda V1.2.19 — Added complete Telegram Bot news publisher (photo+caption & text-to-post with <=150 KB compressed featured image, private invite-link team authorization, /health, optional channel forwarding & Bengali BotFather guide), plus enhanced FB OAuth callback secret BOM/whitespace trimming and health diagnostics (secretSource/secretLen)."
+  "packageSha256": "3f860453d722c5681b99d0a0ff0106b0c26c6f990960e59d8ddfdbfdba6090c7",
+  "changelog": "Andromeda V1.2.19 — Added full Telegram Bot News Publisher under News Management (text/headline/photo+caption auto-posting with <=150 KB image compression, secret deep-link team authorization, optional Telegram channel cross-posting, /health & /help commands, and Bengali @BotFather setup guide) plus hardened Facebook OAuth callback secret loading (prefers config.php over stale env vars, strips BOM/whitespace, adds safe health diagnostics)."
 }
