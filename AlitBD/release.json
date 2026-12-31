@@ -1,11 +1,11 @@
 {
-  "version": "1.2.15",
-  "displayVersion": "Andromeda V1.2.15",
+  "version": "1.2.16",
+  "displayVersion": "Andromeda V1.2.16",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "majorUpdate": false,
   "graceDays": 3,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "packageSha256": "412a0c3d8783441cd95bd58881e17011a796ca226f2bd173c347a4a935d6d344",
-  "changelog": "Andromeda V1.2.15 — Upgraded 1-Click Facebook Page Connect to OAuth v23.0 authorization code flow (response_type=code, auth_type=rerequest, HMAC-SHA256 signed state) requesting all 6 Page permissions (public_profile, pages_show_list, pages_manage_posts, pages_read_engagement, pages_read_user_content, pages_manage_engagement), added Firebase central app config support (admin_settings/fb_oauth), standalone relay script (firebase/fb-oauth-callback.php), and removed developer-portal steps from the end-user flow. Manual mode stays unchanged."
+  "packageSha256": "ea445620e9a214c4ac5a811e5a2c6e12a3bfd654e27d224c6aebffe6211adaa8",
+  "changelog": "Andromeda V1.2.16 — Added Firebase Hosting OAuth callback page (fb/callback.html) with /fb/callback rewrite, honored responseType from Firebase admin_settings/fb_oauth (auto-selecting token for static .html relays and code for PHP relays), and ignored placeholder callback URLs safely."
 }
