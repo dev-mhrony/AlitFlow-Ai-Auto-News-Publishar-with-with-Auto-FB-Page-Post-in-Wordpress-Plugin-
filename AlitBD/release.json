@@ -1,11 +1,11 @@
 {
-  "version": "1.2.16",
-  "displayVersion": "Andromeda V1.2.16",
+  "version": "1.2.17",
+  "displayVersion": "Andromeda V1.2.17",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "majorUpdate": false,
   "graceDays": 3,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "packageSha256": "ea445620e9a214c4ac5a811e5a2c6e12a3bfd654e27d224c6aebffe6211adaa8",
-  "changelog": "Andromeda V1.2.16 — Added Firebase Hosting OAuth callback page (fb/callback.html) with /fb/callback rewrite, honored responseType from Firebase admin_settings/fb_oauth (auto-selecting token for static .html relays and code for PHP relays), and ignored placeholder callback URLs safely."
+  "packageSha256": "0598e08839cafb3d7a0691494d5495f67e5e30591cc27b9a352eaf3a41183002",
+  "changelog": "Andromeda V1.2.17 — Made Facebook App ID & App Secret fields editable/clearable instead of permanently locked, and set 1940377663735337 as the default App ID across all plugin installs."
 }
