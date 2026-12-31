@@ -1,11 +1,11 @@
 {
-  "version": "1.2.20",
-  "displayVersion": "Andromeda V1.2.20",
+  "version": "1.2.21",
+  "displayVersion": "Andromeda V1.2.21",
   "minRequiredVersion": "1.0.0",
   "forceUpdate": false,
   "majorUpdate": false,
   "graceDays": 3,
   "packageUrl": "https://raw.githubusercontent.com/dev-mhrony/AlitFlow-Ai-Auto-News-Publishar-with-with-Auto-FB-Page-Post-in-Wordpress-Plugin-/main/AlitBD/AlitFlow.zip",
-  "packageSha256": "00b4a2f2aa72c702df4b1f7c388b691a5bf46c801777e3b7883d516c44b5d2d5",
-  "changelog": "Andromeda V1.2.20 — Moved Telegram Bot to the end of the Social Media menu, added global Firebase-synced Telegram Bot limits matching subscription website slots (maxDomains, metadata-only without storing raw tokens), and marked long-lived exchanged Facebook Page tokens as never-expiring (tokenLifetime: never)."
+  "packageSha256": "fa7a1f312fa0cdc2baaface612e7c48e5c8cc4f3621214032fc60f1ce54457e6",
+  "changelog": "Andromeda V1.2.21 — Restored the Manual Facebook Page connection tab alongside 1-Click OAuth v23.0 (plus Edit Credentials toggle on connected pages) and added optional configId support for Facebook Login for Business apps."
 }
